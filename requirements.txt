@@ -1,0 +1,8 @@
+# Data Manipulation
+pandas
+
+# Visualizations
+matplotlib
+
+# Optional: Jupyter Notebook (highly recommended for data analysis)
+notebook
